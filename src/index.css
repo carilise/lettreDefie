@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --color-orange: #f97415;
+  --color-dark: #19101c;
+  --color-grayish: #b4b2b5;
+  --color-blackish: #110b14;
+  --color-blue: #0898e2;
+  --color-light: #fafafa;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--color-dark);
+  color: var(--color-light);
+}
+
+.btn-primary {
+  background-color: var(--color-orange);
+  color: var(--color-light);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.card-player1 {
+  background-color: var(--color-blue);
+  color: var(--color-light);
+  padding: 1rem;
+  border-radius: 1rem;
+}

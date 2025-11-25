@@ -1,0 +1,78 @@
+$primary-color: #007bff;
+$active-color: orange;
+$font-title: 'Segoe UI', sans-serif;
+
+.game-lobby {
+    text-align: center;
+    padding: 2rem;
+    font-family: $font-title;
+
+
+    .scores {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        margin-bottom: 1rem;
+
+        .player-score {
+            font-size: 1.2rem;
+            padding: 1rem 8rem;
+            border-radius: 8px;
+            background-color: #1d112b;
+            transition: all 0.3s ease;
+
+            h1,
+            p {
+                transition: font-size 0.3s ease;
+                font-size: 1rem;
+            }
+
+            &.active {
+                background-color: $primary-color;
+                font-weight: bold;
+
+                h1,
+                p {
+                    font-size: 1.4rem; // ou 1.5rem selon ton goût
+                }
+            }
+        }
+
+    }
+
+    .instruction {
+        margin: 1rem 0;
+        color: #928b8b;
+    }
+
+    .ColorH2 {
+        margin-top: 90px;
+        color: $primary-color;
+        font-weight: 900;
+        font-size: 1.5rem;
+    }
+
+    .letter-grid {
+        display: grid;
+        grid-template-columns: repeat(9, 1fr);
+        gap: 0.5rem;
+        margin-top: 1rem;
+        // padding-left: 120rem;
+        padding-left: 18rem;
+        padding-right: 18rem;
+
+        // .letter-button {
+        //     padding: 0.2rem;
+        //     font-size: 1rem;
+        //     background-color: $primary-color;
+        //     color: white;
+        //     border: none;
+        //     border-radius: 6px;
+        //     cursor: pointer;
+
+        //     &:hover {
+        //         background-color: darken($primary-color, 10%);
+        //     }
+        // }
+    }
+}
